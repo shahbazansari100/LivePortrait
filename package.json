@@ -1,0 +1,11 @@
+{
+  "name": "living-ascii-portrait",
+  "version": "2.0.0",
+  "private": true,
+  "description": "WebGL ASCII portrait with smooth eye tracking, blinking and breathing",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "start:python": "python3 server/server.py"
+  }
+}

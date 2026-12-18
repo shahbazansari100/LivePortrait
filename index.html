@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050507">
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+    <canvas id="portrait" aria-label="Interactive ASCII portrait whose eyes follow your cursor"></canvas>
+    <div class="loading" id="loading">Preparing portrait…</div>
+
+    <div class="ui" id="ui">
+      <button data-act="colour" id="btn-colour" title="Colour mode (C)">Colour</button>
+      <button data-act="coarser" title="Bigger glyphs ( [ )">A</button>
+      <button data-act="finer" title="Finer glyphs ( ] )" class="small">A</button>
+      <button data-act="eyes" id="btn-eyes" title="Eye close-up (E / double-click)">Eyes</button>
+      <button data-act="reset" title="Reset view (R)">Reset</button>
+      <button data-act="full" title="Fullscreen (F)">Full</button>
+    </div>
+    <div class="hint">Move to make her look <span>·</span> Scroll / pinch to zoom <span>·</span> Double-click: eyes <span>·</span> C colour <span>·</span> F fullscreen</div>
+  </main>
+
+  <script src="js/portrait-data.js"></script>
+  <script src="js/shader.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
